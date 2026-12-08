@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VisualVault | Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">VisualVault<span>.</span></a>
+        <nav>
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="subtitle">EXPLORE THE WORLD THROUGH LENS</p>
+            <h1>Every Picture<br> Tells a <span>Story.</span></h1>
+            <p class="hero-text">A curated collection of beautiful moments, places and perspectives.</p>
+            <a href="#gallery" class="explore-btn">Explore Gallery ↓</a>
+        </section>
+
+        <section class="gallery-section" id="gallery">
+            <div class="section-heading">
+                <div>
+                    <p class="subtitle">OUR COLLECTION</p>
+                    <h2>Discover Moments</h2>
+                </div>
+                <p>Explore our visual collection.</p>
+            </div>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="nature">Nature</button>
+                <button class="filter-btn" data-filter="architecture">Architecture</button>
+                <button class="filter-btn" data-filter="travel">Travel</button>
+            </div>
+
+            <div class="gallery-grid" id="galleryGrid"></div>
+        </section>
+
+        <section class="about" id="about">
+            <p class="subtitle">ABOUT VISUALVAULT</p>
+            <h2>Collecting moments, one frame at a time.</h2>
+        </section>
+    </main>
+
+    <div class="lightbox" id="lightbox">
+        <button class="close-btn" id="closeBtn">&times;</button>
+        <button class="nav-btn prev-btn" id="prevBtn">&#10094;</button>
+        <img id="lightboxImage" src="" alt="Gallery preview">
+        <button class="nav-btn next-btn" id="nextBtn">&#10095;</button>
+        <p id="imageCaption"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

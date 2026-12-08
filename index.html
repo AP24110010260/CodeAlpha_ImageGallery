@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VisualVault | Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">VisualVault<span>.</span></a>
+        <nav>
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="subtitle">EXPLORE THE WORLD THROUGH LENS</p>
+            <h1>Every Picture<br> Tells a <span>Story.</span></h1>
+            <p class="hero-text">A curated collection of beautiful moments, places and perspectives.</p>
+            <a href="#gallery" class="explore-btn">Explore Gallery ↓</a>
+        </section>
+
+        <section class="gallery-section" id="gallery">
+            <div class="section-heading">
+                <div>
+                    <p class="subtitle">OUR COLLECTION</p>
+                    <h2>Discover Moments</h2>
+                </div>
+                <p>Explore our visual collection.</p>
+            </div>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="nature">Nature</button>
+                <button class="filter-btn" data-filter="architecture">Architecture</button>
+                <button class="filter-btn" data-filter="travel">Travel</button>
+            </div>
+
+            <div class="gallery-tools">
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input type="search" id="gallerySearch"
+                        placeholder="Search photographs..." aria-label="Search photographs">
+                </div>
+                <button id="favoritesToggle" class="favorites-toggle">
+                    ♡ Favorites <span id="favoriteCount">0</span>
+                </button>
+            </div>
+
+            <p id="resultsCount" class="results-count"></p>
+            <div class="gallery-grid" id="galleryGrid"></div>
+        </section>
+
+        <section class="about" id="about">
+            <p class="subtitle">ABOUT VISUALVAULT</p>
+            <h2>Collecting moments, one frame at a time.</h2>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">VisualVault<span>.</span></a>
+                <p>A curated collection of beautiful moments, places and perspectives.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="#gallery">Gallery</a>
+                <a href="#about">About</a>
+            </div>
+
+            <div class="footer-credits">
+                <h3>Image Credits</h3>
+                <p>Photography sourced from Unsplash.</p>
+                <a href="https://unsplash.com/license" target="_blank"
+                   rel="noopener noreferrer">View image license</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 VisualVault. All rights reserved.</p>
+            <p>Designed with a passion for photography.</p>
+        </div>
+    </footer>
+
+
+    <div class="lightbox" id="lightbox">
+        <button class="close-btn" id="closeBtn">&times;</button>
+        <button class="nav-btn prev-btn" id="prevBtn">&#10094;</button>
+        <img id="lightboxImage" src="" alt="Gallery preview">
+        <button class="nav-btn next-btn" id="nextBtn">&#10095;</button>
+        <p id="imageCaption"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
