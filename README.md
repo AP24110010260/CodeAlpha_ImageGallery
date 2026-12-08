@@ -93,3 +93,25 @@ Live Website: https://ap24110010260.github.io/CodeAlpha_ImageGallery/
 **Developed by:** Bhogi Shanmukha Tagore
 
 **Project:** CodeAlpha Internship Task - Image Gallery
+## Project Screenshots
+
+### Desktop Homepage
+![Desktop Homepage](screenshots/desktop-home.png)
+
+### Desktop Gallery
+![Desktop Gallery](screenshots/desktop-gallery.png)
+
+### Mobile Homepage
+![Mobile Homepage](screenshots/mobile-home.png)
+
+### Mobile Gallery
+![Mobile Gallery](screenshots/mobile-gallery.png)
+
+### About Section
+![About Section](screenshots/about-section.png)
+
+## Author
+
+**Bhogi Shanmukha Tagore**
+
+CodeAlpha Internship Project | Image Gallery
